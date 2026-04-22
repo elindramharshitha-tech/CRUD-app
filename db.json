@@ -1,0 +1,17 @@
+{
+  "user": [
+    {
+      "name": "Harshitha",
+      "id": "2ExAwdoVI20"
+    },
+    {
+      "name": "Harshh",
+      "id": "fE8VtlVAnVU"
+    },
+    {
+      "name": "Harshuu",
+      "id": "fNX75g1rwHQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
